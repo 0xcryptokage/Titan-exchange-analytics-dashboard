@@ -4,7 +4,13 @@ The dashboard was originally built in **2025**. This repository archives its ori
 
 [View the original dashboard on Dune](https://dune.com/0xckg/titan-exchange-meta-dex-aggregator). This repository contains the SQL, not cached chart results. The Dune dashboard may require a refresh to display results. No queries were rerun to create this archive.
 
-The queries use Dune’s `dex_solana.trades` dataset to analyze Titan-routed swaps, USD volume, and trader activity by time period, trading pair, and AMM.
+## What the dashboard tracks
+
+Titan Exchange is a Solana meta-aggregator. This dashboard covers only swaps attributed to **Titan’s Argos v1** routing program in Dune’s `dex_solana.trades` dataset. It does not include Titan orders routed through other aggregators when those trades are not attributed to Argos v1. The totals are for Argos v1, not all Titan activity.
+
+**Argos v1 program address (Solana):** `T1TANpTeScyeqVzzgNViGDNrkQ6qHz9KrSBS4aNXvGT`
+
+The dashboard shows USD swap volume, swap counts, and unique traders across 24-hour, 7-day, 30-day, and all-time views. It also breaks down activity by AMM and trading pair and shows trader volume distribution and new versus returning traders.
 
 ## Queries and charts
 
